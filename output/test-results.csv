@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records verified; all original fields preserved and monitoring states correct.,24 records verified; 13 ALERT and 11 NORMAL; original fields preserved.,PASS,test-summary.txt - T01
+T02,Missing or empty input,Missing and empty files detected safely.,Missing file and empty CSV both detected safely.,PASS,test-summary.txt - T02
+T03,Synthetic threshold violation,A value above its threshold produces ALERT.,Synthetic value 61.0 is above threshold 60; ALERT generated.,PASS,test-summary.txt - T03

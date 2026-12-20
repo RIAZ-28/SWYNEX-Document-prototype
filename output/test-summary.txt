@@ -1,0 +1,7 @@
+SWYNEX TASK 4 - PROTOTYPE VALIDATION
+------------------------------------
+T01: PASS - 24 records verified; 13 ALERT and 11 NORMAL; original fields preserved.
+T02: PASS - Missing file and empty CSV both detected safely.
+T03: PASS - Synthetic value 61.0 is above threshold 60; ALERT generated.
+------------------------------------
+Total tests: 3 | Passed: 3 | Failed: 0
